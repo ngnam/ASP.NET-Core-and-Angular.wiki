@@ -6,4 +6,10 @@ Nếu bạn không hoặc chưa biết ý nghĩa của các định nghĩa và t
 
 ## 1. Single-page application (SPAs)
 
-## 2. 
+Nói ngắn gọn, một SPA là một ứng dụng web-based để cung cấp trải nghiệm người dùng giống như một ứng dụng desktop.
+
+Nếu chúng ta xem xét thực tế là tất cả các SPAs vẫn được phục vụ thông qua máy chủ web và do đó các trình duyệt web truy cập giống như bất kỳ trang web tiêu chuẩn nào khác, chúng tôi có thể dễ dàng hiểu được kết quả mong muốn đó chỉ có thể đạt được bằng cách thay đổi một số mẫu mặc định thường được sử dụng trong phát triển web, chẳng hạn như tải tài nguyên, quản lý DOM và điều hướng UI. Trong một SPA tốt, cả nội dung và tài nguyên - HTML, JavaScript, CSS, v.v. - đều được truy xuất trong một lần tải trang hoặc được tự động tìm nạp khi cần. Điều này cũng có nghĩa là trang không tải lại hoặc làm mới, nó chỉ thay đổi và điều chỉnh để đáp ứng với hành động của người dùng, thực hiện các cuộc gọi phía máy chủ khi cần thiết.
+
+**Đây là một số tính năng chính được cung cấp bởi một SPA hiện nay:**
+
+## 2.  
